@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TS</title>
+  </head>
+  <body class="dark-mode">
+    <div class="father__god">
+      <header class="header">
+        <h1 class="header__title">devfinder</h1>
+        <button class="header__btn">
+          <img src="/images/moon.svg" alt="" />
+        </button>
+      </header>
+
+      <form class="search">
+        <div class="search__box">
+          <img class="search__image" src="./public/images/search.svg" alt="" />
+          <input class="search__input" type="text" />
+        </div>
+        <button class="search__btn">Search</button>
+      </form>
+
+      <div class="profile-info">
+        <div class="octocat">
+          <div class="octocat__box">
+            <img
+              class="octocat__img"
+              src="./public/images/hithup-image.png"
+              alt=""
+            />
+
+            <div>
+              <h3 class="octocat__name"><span id="name"></span></h3>
+              <p class="octocat__userName">@<span id="userName"></span></p>
+            </div>
+          </div>
+          <p class="octocat__createt" id="updated_at"></p>
+        </div>
+
+        <div class="content">
+          <p class="content__text">
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec
+            odio. Quisque volutpat mattis eros.
+          </p>
+          <ul class="content__list">
+            <li class="content__item">
+              <p class="content__item-text">Repos</p>
+              <h2 class="content__title public_repos"></h2>
+            </li>
+
+            <li class="content__item">
+              <p class="content__item-text">Followers</p>
+              <h2 class="content__title followers"></h2>
+            </li>
+
+            <li class="content__item">
+              <p class="content__item-text">Following</p>
+              <h2 class="content__title following"></h2>
+            </li>
+          </ul>
+
+          <ul class="profile__list">
+            <li class="profile__item">
+              <div class="profile__box">
+                <img
+                  src="./public/images/lacation.svg"
+                  alt=""
+                  class="profile__image"
+                  id="location"
+                />
+                <a href="" id="profile__location" class="profile__link"></a>
+              </div>
+
+              <div class="profile__box">
+                <img
+                  src="./public/images/blog.svg"
+                  alt=""
+                  class="profile__image"
+                  id="blog"
+                />
+                <a href="" id="profile__blog" class="profile__link"></a>
+              </div>
+            </li>
+
+            <li class="profile__item">
+              <div class="profile__box">
+                <img
+                  src="./public/images/twitter.svg"
+                  alt=""
+                  class="profile__image"
+                  id="twitter"
+                />
+                <a href="" id="profile__twitter" class="profile__link"></a>
+              </div>
+
+              <div class="profile__box">
+                <img
+                  src="./public/images/building.svg"
+                  alt=""
+                  class="profile__image"
+                  id="company"
+                />
+                <a href="" id="profile__company" class="profile__link"></a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
