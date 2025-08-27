@@ -54,7 +54,6 @@ body.dark-mode {
   --color-text: #ffffff; /* asosiy text oppoq */
 }
 
-/* ==================== Global style ==================== */
 *,
 *::after,
 *::before {
@@ -96,7 +95,6 @@ body {
   font-weight: 400;
 }
 
-/* ==================== Header ==================== */
 .header {
   display: flex;
   align-items: center;
@@ -118,7 +116,6 @@ body {
   cursor: pointer;
 }
 
-/* ==================== Search ==================== */
 .search {
   width: 100%;
   max-width: 73rem;
@@ -156,7 +153,6 @@ body {
   cursor: pointer;
 }
 
-/* ==================== Profile ==================== */
 .profile-info {
   width: 100%;
   max-width: 73rem;
@@ -201,7 +197,6 @@ body {
   padding-top: 1rem;
 }
 
-/* ==================== Content ==================== */
 .content {
   padding-left: 15.4rem;
 }
@@ -235,7 +230,6 @@ body {
   color: var(--color-dark);
 }
 
-/* ==================== Profile links ==================== */
 .profile__list {
   display: flex;
   justify-content: space-between;

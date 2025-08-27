@@ -26,5 +26,5 @@ searchForm.addEventListener("submit", (e) => {
       alert("User topilmadi!");
     });
 
-  searchInput.value = ""; // inputni tozalash
+  searchInput.value = "";
 });

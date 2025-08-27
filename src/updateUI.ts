@@ -52,7 +52,3 @@ export const updateUI = (user: User) => {
     bioEl.textContent = "This profile has no bio";
   }
 };
-
-// const name = document.querySelector("name")!;
-// const userName = document.querySelector("userName")!;
-// const location = document.querySelector("location")!;
